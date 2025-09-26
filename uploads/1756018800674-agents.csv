@@ -1,0 +1,6 @@
+agent_id,name,email,phone,status,created_at
+A001,Ramesh K,ramesh@example.com,9876543210,Active,2025-08-01
+A002,Priya S,priya@example.com,9876543211,Active,2025-08-03
+A003,Anil M,anil@example.com,9876543212,Inactive,2025-08-05
+A004,Kavya R,kavya@example.com,9876543213,Active,2025-08-07
+A005,Salman P,salman@example.com,9876543214,Active,2025-08-10
